@@ -59,6 +59,10 @@ module.exports = {
     { name: 'radio hit', image: '/scenes/clover-meadow/hit.webp', depth: 0.12, box: { x: 27.08, y: 47.22, width: 8.75, height: 11.67 }, item: 'radio' }, // 45
     { name: 'lantern hit', image: '/scenes/clover-meadow/hit.webp', depth: 0.12, box: { x: 35.94, y: 47.96, width: 3.12, height: 6.48 }, item: 'lantern' }, // 46
     { name: 'effects', image: '/scenes/clover-meadow/hit.webp', depth: 0.3, box: { x: 0, y: 0, width: 100, height: 100 } }, // 47
+    { name: 'Water buffalo', image: '/scenes/clover-meadow/buffalo.webp', depth: 0.12, box: { x: 46.9, y: 39.83, width: 11.2, height: 16.67 }, light: true, item: 'buffalo' }, // 48
+    { name: 'Water buffalo at night', image: '/scenes/clover-meadow/buffalo_night.webp', depth: 0.12, box: { x: 46.9, y: 39.83, width: 11.2, height: 16.67 }, night: true, item: 'buffalo' }, // 49
+    { name: 'Tiger', image: '/scenes/clover-meadow/tiger.webp', depth: 0.12, box: { x: 68.8, y: 41.07, width: 7.4, height: 15.73 }, light: true, item: 'tiger' }, // 50
+    { name: 'Tiger at night', image: '/scenes/clover-meadow/tiger_night.webp', depth: 0.12, box: { x: 68.8, y: 41.07, width: 7.4, height: 15.73 }, night: true, item: 'tiger' }, // 51
   ],
   // ===== CLICKABLE OBJECTS: where a click does something (toggle light / effect / curtains, or open the music player). `layer` = index above. =====
   objects: [
@@ -81,6 +85,8 @@ module.exports = {
     { key: 'lily_pads', label: 'Lily pads and lotus', surface: 'water', home: { x: 21.88, y: 74.07 }, bounds: { x: 18.65, y: 69.54, width: 6.35, height: 4.81 }, thumb: '/scenes/clover-meadow/lily_pads_thumb.webp', flippable: false, unique: false, inDefault: false, scale: { min: 0.6, max: 1.8 } },
     { key: 'duck', label: 'Rubber duck', surface: 'water', home: { x: 33.33, y: 71.3 }, bounds: { x: 30.89, y: 65.19, width: 4.79, height: 6.67 }, thumb: '/scenes/clover-meadow/duck_thumb.webp', flippable: false, unique: false, inDefault: false, scale: { min: 0.6, max: 1.8 } },
     { key: 'paper_boat', label: 'Paper boat', surface: 'water', home: { x: 52.08, y: 72.22 }, bounds: { x: 49.38, y: 66.48, width: 5.31, height: 6.39 }, thumb: '/scenes/clover-meadow/paper_boat_thumb.webp', flippable: false, unique: false, inDefault: false, scale: { min: 0.6, max: 1.8 } },
+    { key: 'buffalo', label: 'Water buffalo', surface: 'shore', home: { x: 52.5, y: 56.5 }, bounds: { x: 46.9, y: 39.83, width: 11.2, height: 16.67 }, thumb: '/scenes/clover-meadow/buffalo_thumb.webp', flippable: true, unique: false, inDefault: false, scale: { min: 0.6, max: 1.6 } },
+    { key: 'tiger', label: 'Tiger', surface: 'shore', home: { x: 72.5, y: 56.8 }, bounds: { x: 68.8, y: 41.07, width: 7.4, height: 15.73 }, thumb: '/scenes/clover-meadow/tiger_thumb.webp', flippable: true, unique: false, inDefault: false, scale: { min: 0.6, max: 1.6 } },
   ],
   surfaces: [
     { key: 'dock', area: { x: 13, y: 53, width: 26, height: 9 }, perspective: { farY: 53, nearY: 62, farScale: 0.85, nearScale: 1.15 }, drawAt: 32 },
