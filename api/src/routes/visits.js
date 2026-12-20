@@ -43,7 +43,7 @@ function visitsRouter({ Scene, DailyStat, DailyVisitor }, { statsToken = process
     if (!crypto.timingSafeEqual(a, b)) return res.status(401).json({ error: 'Send the stats token as "Authorization: Bearer <token>"' });
 
     const days = Math.min(Math.max(parseInt(req.query.days, 10) || 7, 1), 90);
-    const since = new Date(Date.now() - (days - 1) * 86400000).toISOString().slice(0, 10);
+    const since = new Date(Date.parse(now()) - (days - 1) * 86400000).toISOString().slice(0, 10);
     const rows = await DailyStat.find({ day: { $gte: since } }).sort({ day: -1 }).lean();
     const byDay = new Map();
     for (const row of rows) {
